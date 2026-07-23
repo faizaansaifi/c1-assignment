@@ -1,0 +1,25 @@
+{
+  "name": "support-ticket-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Support Ticket Management System — practical assessment",
+  "scripts": {
+    "db:init": "node database/schema-or-migrations/init.js",
+    "db:seed": "node database/seed-data/seed.js",
+    "backend:start": "npm run start --prefix backend",
+    "backend:dev": "npm run dev --prefix backend",
+    "frontend:dev": "npm run dev --prefix src/frontend",
+    "frontend:build": "npm run build --prefix src/frontend",
+    "test": "jest --runInBand",
+    "postinstall": "npm install --prefix backend && npm install --prefix src/frontend"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^10.1.4",
+    "supertest": "^7.0.0"
+  }
+}
